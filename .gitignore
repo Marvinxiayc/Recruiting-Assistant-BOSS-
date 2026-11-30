@@ -10,3 +10,16 @@ coverage/
 *.tgz
 *.local.*
 .DS_Store
+
+# Local recruitment data - do not upload
+candidates-preview.json
+first-candidate-detail.json
+候选人采集表.csv
+*.log
+
+# Local environment and dependencies
+node_modules/
+.env
+.env.*
+data/
+exports/
